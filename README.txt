@@ -24,8 +24,6 @@ STEP 3 — Run the application:
 
 
 
- LOAD CSV   → Load your own CDR CSV file
-SAMPLE DATA → Load 150 demo records instantly
- EXPORT CSV → Save filtered results to CSV
+
 
 
